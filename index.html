@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Access your personalized developer portal with secure multi-factor and social login interfaces.">
+    <title>Quantum Gate Portal - Sign In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Animated Ambient Background -->
+    <div class="background-container" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="portal-container">
+        <div class="card-wrapper" id="card-wrapper">
+            
+            <!-- ================= LOGIN CARD (FRONT) ================= -->
+            <section class="auth-card card-front" id="login-section">
+                <!-- Cursor Glow Overlay -->
+                <div class="card-glow" aria-hidden="true"></div>
+
+                <div class="card-header">
+                    <div class="logo-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                        </svg>
+                    </div>
+                    <h2>Welcome Back</h2>
+                    <p>Access your quantum account environment</p>
+                </div>
+
+                <div class="social-auth">
+                    <button class="social-btn" aria-label="Sign in with Google">
+                        <!-- Google SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#EA4335" d="M12.24 10.285V14.4h6.887c-.648 2.41-2.519 4.114-5.136 4.114-3.376 0-6.113-2.737-6.113-6.114s2.737-6.114 6.113-6.114c1.5 0 2.87.545 3.93 1.446l3.07-3.07C18.913 2.185 15.802 1 12.24 1 6.033 1 1 6.033 1 12.24s5.033 11.24 11.24 11.24c5.897 0 10.87-4.223 10.87-11.24 0-.764-.067-1.35-.2-1.955H12.24z"/>
+                        </svg>
+                    </button>
+                    <button class="social-btn" aria-label="Sign in with GitHub">
+                        <!-- GitHub SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#ffffff" fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"/>
+                        </svg>
+                    </button>
+                    <button class="social-btn" aria-label="Sign in with Apple">
+                        <!-- Apple SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#ffffff" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.22.67-2.94 1.51-.62.73-1.16 1.87-1.01 2.98 1.11.09 2.27-.58 2.96-1.43z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="divider">or sign in with email</div>
+
+                <form class="form-content" id="login-form" novalidate>
+                    <!-- Email Group -->
+                    <div class="input-group">
+                        <input type="email" id="login-email" class="input-field" placeholder=" " required autocomplete="username">
+                        <label for="login-email" class="input-label">Email Address</label>
+                        <span class="error-message">Please enter a valid email address</span>
+                    </div>
+
+                    <!-- Password Group -->
+                    <div class="input-group">
+                        <input type="password" id="login-password" class="input-field" placeholder=" " required autocomplete="current-password">
+                        <label for="login-password" class="input-label">Password</label>
+                        <span class="password-toggle" id="toggle-login-pass" aria-label="Toggle password visibility">
+                            <!-- Eye icon -->
+                            <svg class="eye-open" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </span>
+                        <span class="error-message">Password cannot be empty</span>
+                    </div>
+
+                    <!-- Form Utilities -->
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" id="remember-me-checkbox">
+                            <span class="custom-checkbox" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="btn-login">
+                        <span class="btn-text">Initialize Sign In</span>
+                        <span class="spinner" aria-hidden="true"></span>
+                    </button>
+                </form>
+
+                <div class="card-footer">
+                    Don't have an account? 
+                    <button class="toggle-form-btn" id="register-toggle-btn">Sign Up</button>
+                </div>
+            </section>
+
+
+            <!-- ================= REGISTER CARD (BACK) ================= -->
+            <section class="auth-card card-back" id="register-section">
+                <!-- Cursor Glow Overlay -->
+                <div class="card-glow" aria-hidden="true"></div>
+
+                <div class="card-header">
+                    <div class="logo-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                        </svg>
+                    </div>
+                    <h2>Create Account</h2>
+                    <p>Join the quantum development network</p>
+                </div>
+
+                <div class="social-auth">
+                    <button class="social-btn" aria-label="Sign up with Google">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#EA4335" d="M12.24 10.285V14.4h6.887c-.648 2.41-2.519 4.114-5.136 4.114-3.376 0-6.113-2.737-6.113-6.114s2.737-6.114 6.113-6.114c1.5 0 2.87.545 3.93 1.446l3.07-3.07C18.913 2.185 15.802 1 12.24 1 6.033 1 1 6.033 1 12.24s5.033 11.24 11.24 11.24c5.897 0 10.87-4.223 10.87-11.24 0-.764-.067-1.35-.2-1.955H12.24z"/>
+                        </svg>
+                    </button>
+                    <button class="social-btn" aria-label="Sign up with GitHub">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#ffffff" fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd"/>
+                        </svg>
+                    </button>
+                    <button class="social-btn" aria-label="Sign up with Apple">
+                        <svg viewBox="0 0 24 24">
+                            <path fill="#ffffff" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.22.67-2.94 1.51-.62.73-1.16 1.87-1.01 2.98 1.11.09 2.27-.58 2.96-1.43z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="divider">or register with email</div>
+
+                <form class="form-content" id="register-form" novalidate>
+                    <!-- Full Name Group -->
+                    <div class="input-group">
+                        <input type="text" id="register-name" class="input-field" placeholder=" " required autocomplete="name">
+                        <label for="register-name" class="input-label">Full Name</label>
+                        <span class="error-message">Name must be at least 2 characters</span>
+                    </div>
+
+                    <!-- Email Group -->
+                    <div class="input-group">
+                        <input type="email" id="register-email" class="input-field" placeholder=" " required autocomplete="email">
+                        <label for="register-email" class="input-label">Email Address</label>
+                        <span class="error-message">Please enter a valid email address</span>
+                    </div>
+
+                    <!-- Password Group -->
+                    <div class="input-group">
+                        <input type="password" id="register-password" class="input-field" placeholder=" " required autocomplete="new-password">
+                        <label for="register-password" class="input-label">Create Password</label>
+                        <span class="password-toggle" id="toggle-register-pass" aria-label="Toggle password visibility">
+                            <svg class="eye-open" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </span>
+                        <span class="error-message">Password must be at least 8 characters with letters & numbers</span>
+                    </div>
+
+                    <!-- Terms checkbox -->
+                    <div class="terms-agreement">
+                        <label class="remember-me">
+                            <input type="checkbox" id="terms-checkbox" required>
+                            <span class="custom-checkbox" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </span>
+                            I agree to the Terms & Privacy Policy
+                        </label>
+                        <span class="error-message" id="terms-error-message" style="margin-top: 4px; display: none;">You must accept the terms to proceed</span>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="btn-register">
+                        <span class="btn-text">Create Account</span>
+                        <span class="spinner" aria-hidden="true"></span>
+                    </button>
+                </form>
+
+                <div class="card-footer">
+                    Already have an account? 
+                    <button class="toggle-form-btn" id="login-toggle-btn">Sign In</button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Toaster notifications element -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
